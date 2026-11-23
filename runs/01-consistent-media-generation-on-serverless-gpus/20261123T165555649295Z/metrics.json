@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": null,
+  "load_s": null,
+  "latency_s": [
+    4.1,
+    4.0,
+    3.9,
+    3.9,
+    3.9,
+    3.9,
+    3.9,
+    3.9,
+    3.9,
+    4.0
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompt": "Center scene is {}. In the middle of image stays smaller toy racoon plastic figure wearing red shirt, blue shorts and yellow clown boots. Use night city drammatic color palette",
+    "seed": 8,
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "RTX4070"
+  },
+  "assets": [
+    {
+      "file": "asset-0.png",
+      "bytes": 395555,
+      "sha256": "cccbc09d09599d3a5aede4cd489caece12b88d9af7ef653617b329d08114c8df"
+    },
+    {
+      "file": "asset-1.png",
+      "bytes": 478190,
+      "sha256": "8f14d5f86ec0997a2c96e8380e84addcbae4ac0030f4041270003fc32204c0d5"
+    },
+    {
+      "file": "asset-2.png",
+      "bytes": 430032,
+      "sha256": "7bed7b4dd79826041afa0605258587714239b6b5b0d032593f9ba1620fcd1ffc"
+    },
+    {
+      "file": "asset-3.png",
+      "bytes": 453805,
+      "sha256": "146043a7965db63d7e87d2c65e93aa9900f0c2f833610bc49cbd48499fb8052d"
+    },
+    {
+      "file": "asset-4.png",
+      "bytes": 428312,
+      "sha256": "6c4b3533dc349893bebde7133d1a67224df40aacd504025c751bf671559eeab8"
+    },
+    {
+      "file": "asset-5.png",
+      "bytes": 428441,
+      "sha256": "6373d7e666c57fa4dce55cfd0f7353f6df70b5d79abccc5b3e4d7522392e8b65"
+    },
+    {
+      "file": "asset-6.png",
+      "bytes": 401214,
+      "sha256": "ce2584c541a45dd8746f023cb8a0ba8f6dcca8479699b1a11da0d5012421091c"
+    },
+    {
+      "file": "asset-7.png",
+      "bytes": 379211,
+      "sha256": "7cd29acaaf9704ed975c834733385dc9565a3ddd978ff47b56b5d6637ca26169"
+    },
+    {
+      "file": "asset-8.png",
+      "bytes": 451289,
+      "sha256": "9516a651228d70495050b44e1256f64bb23ae26a02fd23037527c33319de7782"
+    },
+    {
+      "file": "asset-9.png",
+      "bytes": 413420,
+      "sha256": "7ad32e30c16be24d42fe48adfe15da5c901c7fab6086d13fa03d4fd43040d696"
+    }
+  ],
+  "status": "completed"
+}
