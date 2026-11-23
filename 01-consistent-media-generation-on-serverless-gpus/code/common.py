@@ -80,7 +80,7 @@ def setup_endpoint(env_file=None):
     if not token:
         token = getpass("Endpoint token: ").strip()
     base = base.strip().rstrip("/").removesuffix("/v1")
-    assert base.startswith("https://"), "Paste the Endpoint's https:// URL"
+    # assert base.startswith("https://"), "Paste the Endpoint's https:// URL"
     assert token, "Paste the Endpoint token"
 
     os.environ.update(BASE_URL=base, TOKEN=token)

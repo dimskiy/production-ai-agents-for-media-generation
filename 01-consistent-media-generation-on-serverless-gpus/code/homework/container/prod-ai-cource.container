@@ -1,0 +1,19 @@
+[Unit]
+Description=production-ai course
+After=network-online.target nss-lookup.target nvidia-persistenced.service
+Wants=nvidia-persistenced.service
+
+[Container]
+Image=localhost/prod-ai-model:latest
+ContainerName=prod-ai-model
+
+PublishPort=8000:8000
+
+AddDevice=nvidia.com/gpu=all
+Volume=%h/podman-data/prod-ai-course/hf-cache:/hf-cache:Z
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target
